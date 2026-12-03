@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/rsiota/ore/releases/download/v0.1.0/ore_0.1.0_windows_x86_64.zip",
+            "bin": [
+                "ore_0.1.0_windows_x86_64/ore.exe"
+            ],
+            "hash": "830d070977673d5dc4838ab7b44a7a89c751bc44593d29653608922e06cb5421"
+        }
+    },
+    "homepage": "https://github.com/rsiota/ore",
+    "license": "MIT",
+    "description": "Keyboard-first Git archaeology TUI"
+}
