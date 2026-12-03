@@ -6,7 +6,7 @@ archaeology TUI.
 ## Install
 
 ```powershell
-scoop bucket add rsiota https://github.com/rsiota/scoop-bucket
+scoop bucket add ore https://github.com/rsiota/scoop-ore
 scoop install ore
 ```
 
