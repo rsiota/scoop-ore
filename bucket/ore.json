@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rsiota/ore/releases/download/v0.1.1/ore_0.1.1_windows_x86_64.zip",
+            "url": "https://github.com/rsiota/ore/releases/download/v0.1.2/ore_0.1.2_windows_x86_64.zip",
             "bin": [
-                "ore_0.1.1_windows_x86_64/ore.exe"
+                "ore_0.1.2_windows_x86_64/ore.exe"
             ],
-            "hash": "2c33a0cc903216bef0820355fe37ef58b57dede14ddcb76ef0bbe9066e7d4b0c"
+            "hash": "f7a903d577877d92f860b8f802ad6a115f6de155f42c72f61e658958299b9d68"
         }
     },
     "homepage": "https://github.com/rsiota/ore",
